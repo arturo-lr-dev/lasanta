@@ -1,0 +1,5225 @@
+{
+  "league_name": "La Santa de la Música",
+  "league_url": "https://app.musicleague.com/l/02cecce28038495cad1c529d738db976/",
+  "settings": {
+    "visibility": "UNLISTED",
+    "mode": "ACCELERATED",
+    "downvotes": "ON",
+    "rounds": 12,
+    "songs_per_round": 1,
+    "players": "24 / 100"
+  },
+  "standings": [
+    {
+      "player": "Sara",
+      "score": 39
+    },
+    {
+      "player": "Alicia",
+      "score": 37
+    },
+    {
+      "player": "Mariacm",
+      "score": 36
+    },
+    {
+      "player": "vscampo85",
+      "score": 34
+    },
+    {
+      "player": "Jorge López Guillén",
+      "score": 32
+    },
+    {
+      "player": "MAS",
+      "score": 30
+    },
+    {
+      "player": "saracantero",
+      "score": 25
+    },
+    {
+      "player": "DJ Real Victor Sanchez",
+      "score": 23
+    },
+    {
+      "player": "eva.s1100",
+      "score": 20
+    },
+    {
+      "player": "Lirios Lliris",
+      "score": 18
+    },
+    {
+      "player": "Andrea Siles",
+      "score": 14
+    },
+    {
+      "player": "AngelVicar",
+      "score": 13
+    },
+    {
+      "player": "Angela",
+      "score": 12
+    },
+    {
+      "player": "macarenaalopezz",
+      "score": 10
+    },
+    {
+      "player": "Arturito",
+      "score": 9
+    },
+    {
+      "player": "Kike Ceano",
+      "score": 6
+    },
+    {
+      "player": "sofiavigara",
+      "score": 5
+    },
+    {
+      "player": "Coral Gómez",
+      "score": 5
+    },
+    {
+      "player": "Carla Lala",
+      "score": 4
+    },
+    {
+      "player": "Blanca",
+      "score": 2
+    },
+    {
+      "player": "Manuel Martinez",
+      "score": 0
+    },
+    {
+      "player": "starLATA",
+      "score": -3
+    },
+    {
+      "player": "Alonso Munoz",
+      "score": -7
+    },
+    {
+      "player": "leyla80",
+      "score": -8
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "title": "Cancion para cuando has recibido la nómina",
+      "songs": [
+        {
+          "spotify_id": "2K3bjojp1sCLdMMoO5lJ2p",
+          "title": "Milionària",
+          "artist": "ROSALÍA",
+          "album": "Fucking Money Man",
+          "spotify_url": "https://open.spotify.com/track/2K3bjojp1sCLdMMoO5lJ2p",
+          "score": 8,
+          "voters_count": 8,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1,
+              "comment": "amo"
+            }
+          ]
+        },
+        {
+          "spotify_id": "5wiSmUpfrWBuAT6DKm2uyD",
+          "title": "Money, Money, Money - From 'Mamma Mia!' Original Motion Picture Soundtrack",
+          "artist": "Meryl Streep",
+          "album": "Mamma Mia! The Movie Soundtrack",
+          "spotify_url": "https://open.spotify.com/track/5wiSmUpfrWBuAT6DKm2uyD",
+          "score": 5,
+          "voters_count": 5,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3RTaNSV0rTZl2kOn8Af4lA",
+          "title": "Café Con Ron - Tech-House",
+          "artist": "Marcus Elmett",
+          "album": "Café Con Ron - Tech-House",
+          "spotify_url": "https://open.spotify.com/track/3RTaNSV0rTZl2kOn8Af4lA",
+          "score": 3,
+          "voters_count": 7,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            },
+            {
+              "voter": "Angela",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7bYZBVrnRfqeaPbhRyEvK3",
+          "title": "Thrift Shop (feat. Wanz)",
+          "artist": "Macklemore & Ryan Lewis",
+          "album": "The Heist (Deluxe Edition)",
+          "spotify_url": "https://open.spotify.com/track/7bYZBVrnRfqeaPbhRyEvK3",
+          "score": 3,
+          "voters_count": 2,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "vscampo85",
+              "value": 2
+            },
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5T8EDUDqKcs6OSOwEsfqG7",
+          "title": "Don't Stop Me Now - Remastered 2011",
+          "artist": "Queen",
+          "album": "Jazz (2011 Remaster)",
+          "spotify_url": "https://open.spotify.com/track/5T8EDUDqKcs6OSOwEsfqG7",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0mvkwaZMP2gAy2ApQLtZRv",
+          "title": "It's a Beautiful Day",
+          "artist": "Michael Bublé",
+          "album": "To Be Loved",
+          "spotify_url": "https://open.spotify.com/track/0mvkwaZMP2gAy2ApQLtZRv",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "macarenaalopezz",
+          "votes": [
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4kLLWz7srcuLKA7Et40PQR",
+          "title": "I Gotta Feeling",
+          "artist": "Black Eyed Peas",
+          "album": "THE E.N.D. (THE ENERGY NEVER DIES) [Deluxe Version]",
+          "spotify_url": "https://open.spotify.com/track/4kLLWz7srcuLKA7Et40PQR",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "12sXrSIdiqCtB0vKYHNH29",
+          "title": "All I Do Is Win",
+          "artist": "DJ Khaled",
+          "album": "All I Do Is Win",
+          "spotify_url": "https://open.spotify.com/track/12sXrSIdiqCtB0vKYHNH29",
+          "score": 1,
+          "voters_count": 5,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5USZyz6dnBEn1oLsKcAKQy",
+          "title": "Hallelujah",
+          "artist": "Rufus Wainwright",
+          "album": "Shrek",
+          "spotify_url": "https://open.spotify.com/track/5USZyz6dnBEn1oLsKcAKQy",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0vFOzaXqZHahrZp6enQwQb",
+          "title": "Money",
+          "artist": "Pink Floyd",
+          "album": "The Dark Side of the Moon",
+          "spotify_url": "https://open.spotify.com/track/0vFOzaXqZHahrZp6enQwQb",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "sofiavigara",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7GvCDhqL17l7IrjIcYhRQ9",
+          "title": "La Bomba",
+          "artist": "King Africa",
+          "album": "Voll auf die 12 Malle Vol.2",
+          "spotify_url": "https://open.spotify.com/track/7GvCDhqL17l7IrjIcYhRQ9",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3T07pNAEVr9adeIG9i1ex4",
+          "title": "Color Esperanza",
+          "artist": "Diego Torres",
+          "album": "Un Mundo Diferente",
+          "spotify_url": "https://open.spotify.com/track/3T07pNAEVr9adeIG9i1ex4",
+          "score": 0,
+          "voters_count": 0,
+          "submitter": "Angela",
+          "votes": []
+        },
+        {
+          "spotify_id": "7mDKRYiqejoHzP7dQGxLys",
+          "title": "212",
+          "artist": "Azealia Banks",
+          "album": "Broke with Expensive Taste",
+          "spotify_url": "https://open.spotify.com/track/7mDKRYiqejoHzP7dQGxLys",
+          "score": -2,
+          "voters_count": 4,
+          "submitter": "starLATA",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0HMxrvL8wRCaaORyfbYdwW",
+          "title": "A Gastar la Calle",
+          "artist": "Isabel Aaiún",
+          "album": "La Potra Salvaje",
+          "spotify_url": "https://open.spotify.com/track/0HMxrvL8wRCaaORyfbYdwW",
+          "score": -2,
+          "voters_count": 2,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "title": "Cancion para cerrar la discoteca cuando encienden las luces",
+      "songs": [
+        {
+          "spotify_id": "1cpIInDCM09St4ajfPvPPZ",
+          "title": "Flying Free - Original Mix",
+          "artist": "Pont Aeri",
+          "album": "Pont Aeri, Vol. 4",
+          "spotify_url": "https://open.spotify.com/track/1cpIInDCM09St4ajfPvPPZ",
+          "score": 7,
+          "voters_count": 6,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 2
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1uQ6NWzUWB7tMIAvXZ104N",
+          "title": "PUEDES CONTAR CONMIGO",
+          "artist": "María Escarmiento",
+          "album": "PUEDES CONTAR CONMIGO",
+          "spotify_url": "https://open.spotify.com/track/1uQ6NWzUWB7tMIAvXZ104N",
+          "score": 6,
+          "voters_count": 6,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2cQpVtk5MOSLsGQrgMqT9g",
+          "title": "El Fin del Mundo",
+          "artist": "La La Love You",
+          "album": "El Fin del Mundo",
+          "spotify_url": "https://open.spotify.com/track/2cQpVtk5MOSLsGQrgMqT9g",
+          "score": 5,
+          "voters_count": 5,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7037bX3jdaUWUAXL12CHGy",
+          "title": "Sarà perché ti amo",
+          "artist": "Ricchi E Poveri",
+          "album": "The Collection",
+          "spotify_url": "https://open.spotify.com/track/7037bX3jdaUWUAXL12CHGy",
+          "score": 3,
+          "voters_count": 5,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2tTmW7RDtMQtBk7m2rYeSw",
+          "title": "Quevedo: Bzrp Music Sessions, Vol. 52/66",
+          "artist": "Bizarrap",
+          "album": "Quevedo: Bzrp Music Sessions, Vol. 52/66",
+          "spotify_url": "https://open.spotify.com/track/2tTmW7RDtMQtBk7m2rYeSw",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5IU4JO2cpa0wPK8oQWFfCr",
+          "title": "Un Beso Y Una Flor",
+          "artist": "Nino Bravo",
+          "album": "Super 20",
+          "spotify_url": "https://open.spotify.com/track/5IU4JO2cpa0wPK8oQWFfCr",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "Angela",
+          "votes": [
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3QHMxEOAGD51PDlbFPHLyJ",
+          "title": "Vivir Mi Vida",
+          "artist": "Marc Anthony",
+          "album": "3.0",
+          "spotify_url": "https://open.spotify.com/track/3QHMxEOAGD51PDlbFPHLyJ",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2VMESBUpDqcpoNTQeDdjn6",
+          "title": "Broken Ties - The Whistlers remix",
+          "artist": "The Whistlers",
+          "album": "Makina Frenchcore",
+          "spotify_url": "https://open.spotify.com/track/2VMESBUpDqcpoNTQeDdjn6",
+          "score": 0,
+          "voters_count": 6,
+          "submitter": "sofiavigara",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            },
+            {
+              "voter": "Angela",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6Tnnk7MAnZiDx67DJN2hnx",
+          "title": "Mi gran noche",
+          "artist": "Raphael",
+          "album": "Digan Lo Que Digan: Banda Sonora Original De La Pe",
+          "spotify_url": "https://open.spotify.com/track/6Tnnk7MAnZiDx67DJN2hnx",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7mitXLIMCflkhZiD34uEQI",
+          "title": "Party Rock Anthem",
+          "artist": "LMFAO",
+          "album": "Sorry For Party Rocking",
+          "spotify_url": "https://open.spotify.com/track/7mitXLIMCflkhZiD34uEQI",
+          "score": -1,
+          "voters_count": 5,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "70C4NyhjD5OZUMzvWZ3njJ",
+          "title": "Piano Man",
+          "artist": "Billy Joel",
+          "album": "Piano Man (Legacy Edition)",
+          "spotify_url": "https://open.spotify.com/track/70C4NyhjD5OZUMzvWZ3njJ",
+          "score": -3,
+          "voters_count": 3,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "title": "Canción para vuelta de vacaciones de Semana Santa",
+      "songs": [
+        {
+          "spotify_id": "2zYzyRzz6pRmhPzyfMEC8s",
+          "title": "Highway to Hell",
+          "artist": "AC/DC",
+          "album": "Highway to Hell",
+          "spotify_url": "https://open.spotify.com/track/2zYzyRzz6pRmhPzyfMEC8s",
+          "score": 6,
+          "voters_count": 6,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7pIfwKV8EOPmJlConSHk2E",
+          "title": "Se acabó",
+          "artist": "María Jiménez",
+          "album": "Se acabo",
+          "spotify_url": "https://open.spotify.com/track/7pIfwKV8EOPmJlConSHk2E",
+          "score": 4,
+          "voters_count": 6,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "100Tm6z29RfHTdUQ6NIs0s",
+          "title": "Me Voy",
+          "artist": "Julieta Venegas",
+          "album": "Limon Y Sal",
+          "spotify_url": "https://open.spotify.com/track/100Tm6z29RfHTdUQ6NIs0s",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "72TFWvU3wUYdUuxejTTIzt",
+          "title": "Work",
+          "artist": "Rihanna",
+          "album": "ANTI (Deluxe)",
+          "spotify_url": "https://open.spotify.com/track/72TFWvU3wUYdUuxejTTIzt",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4w3tQBXhn5345eUXDGBWZG",
+          "title": "9 to 5",
+          "artist": "Dolly Parton",
+          "album": "9 To 5 And Odd Jobs",
+          "spotify_url": "https://open.spotify.com/track/4w3tQBXhn5345eUXDGBWZG",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Blanca",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "456WNXWhDwYOSf5SpTuqxd",
+          "title": "Dog Days Are Over",
+          "artist": "Florence + The Machine",
+          "album": "Lungs (Deluxe Version)",
+          "spotify_url": "https://open.spotify.com/track/456WNXWhDwYOSf5SpTuqxd",
+          "score": 2,
+          "voters_count": 5,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Alicia",
+              "value": 2
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": -1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6V4ntlX6608rd3Ec5SpVhj",
+          "title": "Berghain",
+          "artist": "ROSALÍA",
+          "album": "Berghain",
+          "spotify_url": "https://open.spotify.com/track/6V4ntlX6608rd3Ec5SpVhj",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5WDrQbxcgQZb37VboHTdZL",
+          "title": "All My People",
+          "artist": "Sasha Lopez",
+          "album": "All My People",
+          "spotify_url": "https://open.spotify.com/track/5WDrQbxcgQZb37VboHTdZL",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3GaGWoU1KfVqgl7vnRHP55",
+          "title": "Demasiadas Mujeres",
+          "artist": "C. Tangana",
+          "album": "El Madrileño",
+          "spotify_url": "https://open.spotify.com/track/3GaGWoU1KfVqgl7vnRHP55",
+          "score": 0,
+          "voters_count": 4,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6yFacR2XoribBixsZvXxvg",
+          "title": "ME MATA(S)",
+          "artist": "Noan",
+          "album": "ME MATA(S)",
+          "spotify_url": "https://open.spotify.com/track/6yFacR2XoribBixsZvXxvg",
+          "score": 0,
+          "voters_count": 4,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3v1dCP3hk2djfWryqfp7sx",
+          "title": "Caminando por la vida",
+          "artist": "Melendi",
+          "album": "Que El Cielo Espere Sentao..",
+          "spotify_url": "https://open.spotify.com/track/3v1dCP3hk2djfWryqfp7sx",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "sofiavigara",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1mea3bSkSGXuIRvnydlB5b",
+          "title": "Viva La Vida",
+          "artist": "Coldplay",
+          "album": "Viva La Vida or Death and All His Friends",
+          "spotify_url": "https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b",
+          "score": -2,
+          "voters_count": 4,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "title": "Canción para cuando te hacen ghosting",
+      "songs": [
+        {
+          "spotify_id": "4VWYa5kzefsiEF1kBlXEs5",
+          "title": "Te Pintaron Pajaritos (Radio Edit) [feat. Andy Rivera]",
+          "artist": "Yandar & Yostin",
+          "album": "Te Pintaron Pajaritos (Radio Edit) [feat. Andy Rivera]",
+          "spotify_url": "https://open.spotify.com/track/4VWYa5kzefsiEF1kBlXEs5",
+          "score": 7,
+          "voters_count": 7,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2okIVxq5V9JDpATsGA3t36",
+          "title": "Rata De Dos Patas",
+          "artist": "Paquita La Del Barrio",
+          "album": "Taco Placero",
+          "spotify_url": "https://open.spotify.com/track/2okIVxq5V9JDpATsGA3t36",
+          "score": 7,
+          "voters_count": 7,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3ydfhgIZIc2j39NLIhpJpq",
+          "title": "Fuck You",
+          "artist": "CeeLo Green",
+          "album": "The Lady Killer (Deluxe)",
+          "spotify_url": "https://open.spotify.com/track/3ydfhgIZIc2j39NLIhpJpq",
+          "score": 6,
+          "voters_count": 6,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3m0y8qLoznUYi73SUBP8GI",
+          "title": "Ghostbusters",
+          "artist": "Ray Parker Jr.",
+          "album": "Ghostbusters (Original Motion Picture Soundtrack) [2016]",
+          "spotify_url": "https://open.spotify.com/track/3m0y8qLoznUYi73SUBP8GI",
+          "score": 4,
+          "voters_count": 6,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5ddFjrPG8NgQQ6xlOQIVd2",
+          "title": "Tú Me Dejaste De Querer",
+          "artist": "C. Tangana",
+          "album": "El Madrileño",
+          "spotify_url": "https://open.spotify.com/track/5ddFjrPG8NgQQ6xlOQIVd2",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Angela",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1QHY3mxg84dGUQeFn2AEF8",
+          "title": "Vuelve",
+          "artist": "El Canto Del Loco",
+          "album": "Zapatillas",
+          "spotify_url": "https://open.spotify.com/track/1QHY3mxg84dGUQeFn2AEF8",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0gsl92EMIScPGV1AU35nuD",
+          "title": "All By Myself",
+          "artist": "Céline Dion",
+          "album": "Falling into You",
+          "spotify_url": "https://open.spotify.com/track/0gsl92EMIScPGV1AU35nuD",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4SRShYMtFIGgnOU7iBicMH",
+          "title": "Nobody’s Son",
+          "artist": "Sabrina Carpenter",
+          "album": "Man’s Best Friend",
+          "spotify_url": "https://open.spotify.com/track/4SRShYMtFIGgnOU7iBicMH",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0FTmksd2dxiE5e3rWyJXs6",
+          "title": "back to friends",
+          "artist": "sombr",
+          "album": "back to friends",
+          "spotify_url": "https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "Blanca",
+          "votes": [
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1Wrzhfa5bNlqvsnCztz190",
+          "title": "Devuélveme a mi chica",
+          "artist": "Hombres G",
+          "album": "Hombres G (Edición 30 Aniversario)",
+          "spotify_url": "https://open.spotify.com/track/1Wrzhfa5bNlqvsnCztz190",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "12thp4esx4TID2TDSS3Qnz",
+          "title": "Fantasma",
+          "artist": "Karavana",
+          "album": "Entre Amores y Errores",
+          "spotify_url": "https://open.spotify.com/track/12thp4esx4TID2TDSS3Qnz",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "MAS",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5cyMGFUaS3Qwq4h8f3wVdu",
+          "title": "Nunca Al Revés",
+          "artist": "Morat",
+          "album": "SI AYER FUERA HOY",
+          "spotify_url": "https://open.spotify.com/track/5cyMGFUaS3Qwq4h8f3wVdu",
+          "score": 0,
+          "voters_count": 0,
+          "submitter": "sofiavigara",
+          "votes": []
+        },
+        {
+          "spotify_id": "5ts78ZXMYkosHroNMpUXJr",
+          "title": "Quedará En Nuestra Mente",
+          "artist": "Amaia",
+          "album": "Pero No Pasa Nada",
+          "spotify_url": "https://open.spotify.com/track/5ts78ZXMYkosHroNMpUXJr",
+          "score": -3,
+          "voters_count": 3,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3T07pNAEVr9adeIG9i1ex4",
+          "title": "Color Esperanza",
+          "artist": "Diego Torres",
+          "album": "Un Mundo Diferente",
+          "spotify_url": "https://open.spotify.com/track/3T07pNAEVr9adeIG9i1ex4",
+          "score": -8,
+          "voters_count": 10,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": -1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            },
+            {
+              "voter": "Angela",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "title": "Canción para cuando tienes 10 llamadas perdidas de tu madre",
+      "songs": [
+        {
+          "spotify_id": "5pMmWfuL0FTGshYt7HVJ8P",
+          "title": "SOS",
+          "artist": "ABBA",
+          "album": "ABBA Gold",
+          "spotify_url": "https://open.spotify.com/track/5pMmWfuL0FTGshYt7HVJ8P",
+          "score": 7,
+          "voters_count": 6,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "macarenaalopezz",
+              "value": 2
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "47cVjB6QKLkV8RgzGLNJOU",
+          "title": "Llamado de Emergencia",
+          "artist": "Daddy Yankee",
+          "album": "Talento de Barrio",
+          "spotify_url": "https://open.spotify.com/track/47cVjB6QKLkV8RgzGLNJOU",
+          "score": 6,
+          "voters_count": 10,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "Carla Lala",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0HeRFbjqrxHGrWKYXroCUx",
+          "title": "Miedo",
+          "artist": "Leiva",
+          "album": "Diciembre",
+          "spotify_url": "https://open.spotify.com/track/0HeRFbjqrxHGrWKYXroCUx",
+          "score": 6,
+          "voters_count": 6,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5mldsrMy7k0CzAF2QksvCL",
+          "title": "Mari Carmen",
+          "artist": "La Pegatina",
+          "album": "Un secreto a voces",
+          "spotify_url": "https://open.spotify.com/track/5mldsrMy7k0CzAF2QksvCL",
+          "score": 6,
+          "voters_count": 6,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1V6gIisPpYqgFeWbMLI0bA",
+          "title": "Heart Attack",
+          "artist": "Demi Lovato",
+          "album": "Demi",
+          "spotify_url": "https://open.spotify.com/track/1V6gIisPpYqgFeWbMLI0bA",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "sofiavigara",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4TCL0qqKyqsMZml0G3M9IM",
+          "title": "Telephone",
+          "artist": "Lady Gaga",
+          "album": "The Fame Monster (Deluxe Edition)",
+          "spotify_url": "https://open.spotify.com/track/4TCL0qqKyqsMZml0G3M9IM",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Carla Lala",
+          "votes": [
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "36UY7RDSa2F5C4DtDrHV4s",
+          "title": "Oh No",
+          "artist": "Capone",
+          "album": "The Source Magazine (Fr) Mixtapes, Vol. 7",
+          "spotify_url": "https://open.spotify.com/track/36UY7RDSa2F5C4DtDrHV4s",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "09CtPGIpYB4BrO8qb1RGsF",
+          "title": "Sorry",
+          "artist": "Justin Bieber",
+          "album": "Purpose (Deluxe)",
+          "spotify_url": "https://open.spotify.com/track/09CtPGIpYB4BrO8qb1RGsF",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6naxalmIoLFWR0siv8dnQQ",
+          "title": "Oops!...I Did It Again",
+          "artist": "Britney Spears",
+          "album": "Oops!... I Did It Again",
+          "spotify_url": "https://open.spotify.com/track/6naxalmIoLFWR0siv8dnQQ",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "macarenaalopezz",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3z8h0TU7ReDPLIbEnYhWZb",
+          "title": "Bohemian Rhapsody",
+          "artist": "Queen",
+          "album": "Bohemian Rhapsody (The Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/track/3z8h0TU7ReDPLIbEnYhWZb",
+          "score": 3,
+          "voters_count": 4,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "starLATA",
+              "value": 2
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3UhXPxLDFKCj1ZO6mmtV0a",
+          "title": "Apologize",
+          "artist": "OneRepublic",
+          "album": "Dreaming Out Loud",
+          "spotify_url": "https://open.spotify.com/track/3UhXPxLDFKCj1ZO6mmtV0a",
+          "score": 2,
+          "voters_count": 4,
+          "submitter": "Angela",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Carla Lala",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0khVEzctbwmqLvOpg1ecbg",
+          "title": "Ay Mamá",
+          "artist": "Rigoberta Bandini",
+          "album": "Ay Mamá",
+          "spotify_url": "https://open.spotify.com/track/0khVEzctbwmqLvOpg1ecbg",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Carla Lala",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4MvZ76WfNDmkVeQKmqzkah",
+          "title": "Fuego",
+          "artist": "Bomba Estéreo",
+          "album": "Estalla",
+          "spotify_url": "https://open.spotify.com/track/4MvZ76WfNDmkVeQKmqzkah",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "starLATA",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5ArQzSBevAdXTxRY6Ulhbq",
+          "title": "Mama Said",
+          "artist": "Lukas Graham",
+          "album": "Lukas Graham",
+          "spotify_url": "https://open.spotify.com/track/5ArQzSBevAdXTxRY6Ulhbq",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "[Left the league]",
+          "votes": [
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7gu2GC6opE6E2qxPB12uUx",
+          "title": "Oh No, oh no no no no no (Tik Tok Remix)",
+          "artist": "TBeatz",
+          "album": "Oh No, oh no no no no no (Tik Tok Remix)",
+          "spotify_url": "https://open.spotify.com/track/7gu2GC6opE6E2qxPB12uUx",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3OpnE4qm71EGJEOTCKMHPq",
+          "title": "Maravilla",
+          "artist": "Recycled J",
+          "album": "Maravilla",
+          "spotify_url": "https://open.spotify.com/track/3OpnE4qm71EGJEOTCKMHPq",
+          "score": -1,
+          "voters_count": 3,
+          "submitter": "Kike Ceano",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": -1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2N2yrmodOnVF10mKvItC9P",
+          "title": "Don't Cry (Original)",
+          "artist": "Guns N' Roses",
+          "album": "Use Your Illusion I",
+          "spotify_url": "https://open.spotify.com/track/2N2yrmodOnVF10mKvItC9P",
+          "score": -1,
+          "voters_count": 1,
+          "submitter": "leyla80",
+          "votes": [
+            {
+              "voter": "starLATA",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5T8EDUDqKcs6OSOwEsfqG7",
+          "title": "Don't Stop Me Now - Remastered 2011",
+          "artist": "Queen",
+          "album": "Jazz (2011 Remaster)",
+          "spotify_url": "https://open.spotify.com/track/5T8EDUDqKcs6OSOwEsfqG7",
+          "score": -1,
+          "voters_count": 1,
+          "submitter": "Blanca",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7qYfH07c67MRAowdZyxL2Q",
+          "title": "Te Vas, Me Dejas",
+          "artist": "Los Chichos",
+          "album": "Hasta Aquí Hemos Llegado",
+          "spotify_url": "https://open.spotify.com/track/7qYfH07c67MRAowdZyxL2Q",
+          "score": -2,
+          "voters_count": 2,
+          "submitter": "Alonso Munoz",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0NTMtAO2BV4tnGvw9EgBVq",
+          "title": "Bitch Better Have My Money",
+          "artist": "Rihanna",
+          "album": "Bitch Better Have My Money",
+          "spotify_url": "https://open.spotify.com/track/0NTMtAO2BV4tnGvw9EgBVq",
+          "score": -3,
+          "voters_count": 5,
+          "submitter": "starLATA",
+          "votes": [
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": -1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            },
+            {
+              "voter": "Carla Lala",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0A07SauX14NYZ7TMRSEGVq",
+          "title": "El Blues Del Condenado",
+          "artist": "SFDK",
+          "album": "Inkebrantable",
+          "spotify_url": "https://open.spotify.com/track/0A07SauX14NYZ7TMRSEGVq",
+          "score": -3,
+          "voters_count": 5,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": -1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            },
+            {
+              "voter": "Angela",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "title": "Canción que todo el mundo conoce pero le da vergüenza reconocer",
+      "songs": [
+        {
+          "spotify_id": "6epn3r7S14KUqlReYr77hA",
+          "title": "Baby",
+          "artist": "Justin Bieber",
+          "album": "My World 2.0",
+          "spotify_url": "https://open.spotify.com/track/6epn3r7S14KUqlReYr77hA",
+          "score": 5,
+          "voters_count": 5,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5ZrDlcxIDZyjOzHdYW1ydr",
+          "title": "Barbie Girl",
+          "artist": "Aqua",
+          "album": "Aquarium (Special Edition)",
+          "spotify_url": "https://open.spotify.com/track/5ZrDlcxIDZyjOzHdYW1ydr",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2TMhNVnegm2SMQ6lvhaxdm",
+          "title": "Dos Hombres Y Un Destino",
+          "artist": "Bustamante",
+          "album": "Bustamante",
+          "spotify_url": "https://open.spotify.com/track/2TMhNVnegm2SMQ6lvhaxdm",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2i3vslhuXq4h2tYajAbHzS",
+          "title": "Señorita",
+          "artist": "Abraham Mateo",
+          "album": "AM",
+          "spotify_url": "https://open.spotify.com/track/2i3vslhuXq4h2tYajAbHzS",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1mJYIA1fwPgw40Kp9KIouE",
+          "title": "No Rompas Mi Corazón",
+          "artist": "Coyote Dax",
+          "album": "Me Vale",
+          "spotify_url": "https://open.spotify.com/track/1mJYIA1fwPgw40Kp9KIouE",
+          "score": 2,
+          "voters_count": 4,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4HjzdN3HFW2p52Eey2MumB",
+          "title": "El Baile del Gorila",
+          "artist": "Melody",
+          "album": "De Pata Negra",
+          "spotify_url": "https://open.spotify.com/track/4HjzdN3HFW2p52Eey2MumB",
+          "score": 2,
+          "voters_count": 4,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4Rew6lXAnVv6SAJhQo6uig",
+          "title": "Ardillas en las mallas",
+          "artist": "Alfonso Casado",
+          "album": "Phineas Y Ferb",
+          "spotify_url": "https://open.spotify.com/track/4Rew6lXAnVv6SAJhQo6uig",
+          "score": 2,
+          "voters_count": 5,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 2
+            },
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": -1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5ygDXis42ncn6kYG14lEVG",
+          "title": "Baby Shark",
+          "artist": "Pinkfong",
+          "album": "Pinkfong Animal Songs",
+          "spotify_url": "https://open.spotify.com/track/5ygDXis42ncn6kYG14lEVG",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0wMCwhZ5feLebVj8hTEkhL",
+          "title": "Europe's Living A Celebration - Versión Gala Eurovisión",
+          "artist": "Rosa López",
+          "album": "Operación Triunfo – Álbum De Eurovisión",
+          "spotify_url": "https://open.spotify.com/track/0wMCwhZ5feLebVj8hTEkhL",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3ZJPtGUVEYBHpKpbdQWeen",
+          "title": "El baile de los pajaritos",
+          "artist": "Maria Jesus y Su Acordeon",
+          "album": "Recital de Acordeon",
+          "spotify_url": "https://open.spotify.com/track/3ZJPtGUVEYBHpKpbdQWeen",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "leyla80",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2nOOm7CZP7JGoR4pCZaHMN",
+          "title": "ADIOS A LOS PIOJOS",
+          "artist": "Nightbeat",
+          "album": "ADIOS A LOS PIOJOS",
+          "spotify_url": "https://open.spotify.com/track/2nOOm7CZP7JGoR4pCZaHMN",
+          "score": 0,
+          "voters_count": 8,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "leyla80",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5TMLavqGRKNxgzMBrVpC9R",
+          "title": "Mon Amour - Remix",
+          "artist": "zzoilo",
+          "album": "Mon Amour (Remix)",
+          "spotify_url": "https://open.spotify.com/track/5TMLavqGRKNxgzMBrVpC9R",
+          "score": 0,
+          "voters_count": 4,
+          "submitter": "starLATA",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": -1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3UX4D40remuylajGgyNEvE",
+          "title": "Hola Don Pepito, Hola Don José",
+          "artist": "Los Payasos de la Tele",
+          "album": "¿Cómo Están Ustedes?",
+          "spotify_url": "https://open.spotify.com/track/3UX4D40remuylajGgyNEvE",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "leyla80",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7DnMd3BxVOedyOyR7K3F8L",
+          "title": "Las de la Intuición",
+          "artist": "Shakira",
+          "album": "Fijación Oral Volumen 1 (Expanded Edition)",
+          "spotify_url": "https://open.spotify.com/track/7DnMd3BxVOedyOyR7K3F8L",
+          "score": 0,
+          "voters_count": 0,
+          "submitter": "Angela",
+          "votes": []
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "title": "Canción cuando te ponen una reunión de última hora",
+      "songs": [
+        {
+          "spotify_id": "39shmbIHICJ2Wxnk1fPSdz",
+          "title": "Should I Stay or Should I Go - Remastered",
+          "artist": "The Clash",
+          "album": "Combat Rock (Remastered)",
+          "spotify_url": "https://open.spotify.com/track/39shmbIHICJ2Wxnk1fPSdz",
+          "score": 8,
+          "voters_count": 8,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "100Tm6z29RfHTdUQ6NIs0s",
+          "title": "Me Voy",
+          "artist": "Julieta Venegas",
+          "album": "Limon Y Sal",
+          "spotify_url": "https://open.spotify.com/track/100Tm6z29RfHTdUQ6NIs0s",
+          "score": 5,
+          "voters_count": 7,
+          "submitter": "Andrea Siles",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5py3FJrHEuR67BjR7wm8uj",
+          "title": "Me Maten - Live at NPR's Tiny Desk",
+          "artist": "C. Tangana",
+          "album": "El Madrileño (Live at NPR's Tiny Desk)",
+          "spotify_url": "https://open.spotify.com/track/5py3FJrHEuR67BjR7wm8uj",
+          "score": 5,
+          "voters_count": 5,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4FdwRmlzP5KGM7OewGBYiu",
+          "title": "Olvídame y Pega la Vuelta",
+          "artist": "Pimpinela",
+          "album": "Pimpinela",
+          "spotify_url": "https://open.spotify.com/track/4FdwRmlzP5KGM7OewGBYiu",
+          "score": 5,
+          "voters_count": 5,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3xGon93gcCARQ4VgYgoirk",
+          "title": "Sobreviviré",
+          "artist": "Monica Naranjo",
+          "album": "Minage",
+          "spotify_url": "https://open.spotify.com/track/3xGon93gcCARQ4VgYgoirk",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "22D8T98R2LL6PEC0LGrmYt",
+          "title": "Let Me Out",
+          "artist": "Dover",
+          "album": "Follow The City Lights",
+          "spotify_url": "https://open.spotify.com/track/22D8T98R2LL6PEC0LGrmYt",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Angela",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0l0CvurVUrr2w3Jj1hOVFc",
+          "title": "NO",
+          "artist": "Meghan Trainor",
+          "album": "Thank You (Deluxe Version)",
+          "spotify_url": "https://open.spotify.com/track/0l0CvurVUrr2w3Jj1hOVFc",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "53AafWSzYsiJKnAtJTUB5f",
+          "title": "La Tortura (feat. Alejandro Sanz)",
+          "artist": "Shakira",
+          "album": "Fijación Oral Volumen 1 (Expanded Edition)",
+          "spotify_url": "https://open.spotify.com/track/53AafWSzYsiJKnAtJTUB5f",
+          "score": 3,
+          "voters_count": 5,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Angela",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6suU8oBlW4O2pg88tOXgHo",
+          "title": "Under Pressure",
+          "artist": "Queen",
+          "album": "Bohemian Rhapsody (The Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/track/6suU8oBlW4O2pg88tOXgHo",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "starLATA",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7Eb5AYiiGWItBNddlmxvnh",
+          "title": "A quién le importa",
+          "artist": "Alaska Y Dinarama",
+          "album": "No Es Pecado -Remasters",
+          "spotify_url": "https://open.spotify.com/track/7Eb5AYiiGWItBNddlmxvnh",
+          "score": 0,
+          "voters_count": 6,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            },
+            {
+              "voter": "leyla80",
+              "value": -1
+            },
+            {
+              "voter": "Angela",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0qSCyiweyGyPfm6ezuXXUc",
+          "title": "Mañana dios dirá",
+          "artist": "Ana Mena",
+          "album": "bellodrama",
+          "spotify_url": "https://open.spotify.com/track/0qSCyiweyGyPfm6ezuXXUc",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4B3CwwhEAyOqVHGm5kMfkz",
+          "title": "Me das Asco",
+          "artist": "Anabel Lee",
+          "album": "Ganamos Perdiendo",
+          "spotify_url": "https://open.spotify.com/track/4B3CwwhEAyOqVHGm5kMfkz",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4BBC0JXqqZbQH5rQwjiUkp",
+          "title": "Todo Me Da Igual",
+          "artist": "Pignoise",
+          "album": "Año Zero",
+          "spotify_url": "https://open.spotify.com/track/4BBC0JXqqZbQH5rQwjiUkp",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0mJ2qmDI2X4wrSIIBrvvpN",
+          "title": "Sin Vergüenza",
+          "artist": "Arde Bogotá",
+          "album": "Sin Vergüenza",
+          "spotify_url": "https://open.spotify.com/track/0mJ2qmDI2X4wrSIIBrvvpN",
+          "score": -1,
+          "voters_count": 1,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0QKfiqpEU4h9ycPSzIFwYe",
+          "title": "Maniac",
+          "artist": "Michael Sembello",
+          "album": "Flashdance (Original Soundtrack From The Motion Picture)",
+          "spotify_url": "https://open.spotify.com/track/0QKfiqpEU4h9ycPSzIFwYe",
+          "score": -2,
+          "voters_count": 2,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": -1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3B3FUgKPpSTpeHN5ubVQ9W",
+          "title": "Vaffanculo",
+          "artist": "Marco Masini",
+          "album": "T'Innamorerai",
+          "spotify_url": "https://open.spotify.com/track/3B3FUgKPpSTpeHN5ubVQ9W",
+          "score": -4,
+          "voters_count": 4,
+          "submitter": "leyla80",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1,
+              "comment": "no entiendo nada......"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "title": "Canción que describe un domingo de sofa",
+      "songs": [
+        {
+          "spotify_id": "1YiySJUtmc1VLwB8iNctaC",
+          "title": "Hoy no Me Puedo Levantar",
+          "artist": "Mecano",
+          "album": "Ana, José, Nacho",
+          "spotify_url": "https://open.spotify.com/track/1YiySJUtmc1VLwB8iNctaC",
+          "score": 8,
+          "voters_count": 10,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4gWuzW7JABa0RVuIO8Hlo7",
+          "title": "Tranquilísimo",
+          "artist": "Israel B",
+          "album": "Tranquilísimo",
+          "spotify_url": "https://open.spotify.com/track/4gWuzW7JABa0RVuIO8Hlo7",
+          "score": 8,
+          "voters_count": 10,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "386RUes7n1uM1yfzgeUuwp",
+          "title": "The Lazy Song",
+          "artist": "Bruno Mars",
+          "album": "Doo-Wops & Hooligans",
+          "spotify_url": "https://open.spotify.com/track/386RUes7n1uM1yfzgeUuwp",
+          "score": 7,
+          "voters_count": 7,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0CcK0UAwjHSPOGWjupepRF",
+          "title": "Agustito",
+          "artist": "Ketama",
+          "album": "Toma Ketama",
+          "spotify_url": "https://open.spotify.com/track/0CcK0UAwjHSPOGWjupepRF",
+          "score": 6,
+          "voters_count": 5,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "Lirios Lliris",
+              "value": 2
+            },
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "05fIQPYkn7kNqSPu2q9s1Q",
+          "title": "Felicidad",
+          "artist": "Al Bano And Romina Power",
+          "album": "Felicidad",
+          "spotify_url": "https://open.spotify.com/track/05fIQPYkn7kNqSPu2q9s1Q",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Coral Gómez",
+          "votes": [
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7DSAEUvxU8FajXtRloy8M0",
+          "title": "Flowers",
+          "artist": "Miley Cyrus",
+          "album": "Endless Summer Vacation",
+          "spotify_url": "https://open.spotify.com/track/7DSAEUvxU8FajXtRloy8M0",
+          "score": 2,
+          "voters_count": 4,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1EzrEOXmMH3G43AXT1y7pA",
+          "title": "I'm Yours",
+          "artist": "Jason Mraz",
+          "album": "We Sing. We Dance. We Steal Things.",
+          "spotify_url": "https://open.spotify.com/track/1EzrEOXmMH3G43AXT1y7pA",
+          "score": 2,
+          "voters_count": 4,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2VTaauLbYR0VxWaT9rlQFi",
+          "title": "Pienso en Aquella Tarde - Nueva Versión",
+          "artist": "Pereza",
+          "album": "Algo para Cantar",
+          "spotify_url": "https://open.spotify.com/track/2VTaauLbYR0VxWaT9rlQFi",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2M9ro2krNb7nr7HSprkEgo",
+          "title": "Fast Car",
+          "artist": "Tracy Chapman",
+          "album": "Tracy Chapman",
+          "spotify_url": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
+          "score": 1,
+          "voters_count": 5,
+          "submitter": "Kike Ceano",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Jorge López Guillén",
+              "value": -1
+            },
+            {
+              "voter": "Arturito",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1NCuYqMc8hKMb4cpNTcJbD",
+          "title": "Another Day in Paradise - 2016 Remaster",
+          "artist": "Phil Collins",
+          "album": "...But Seriously (Deluxe Edition)",
+          "spotify_url": "https://open.spotify.com/track/1NCuYqMc8hKMb4cpNTcJbD",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6f4LYJwICqxoAILj82kwB0",
+          "title": "Nunca Estoy",
+          "artist": "C. Tangana",
+          "album": "Nunca Estoy",
+          "spotify_url": "https://open.spotify.com/track/6f4LYJwICqxoAILj82kwB0",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "macarenaalopezz",
+          "votes": [
+            {
+              "voter": "starLATA",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "11607FzqoipskTsXrwEHnJ",
+          "title": "Sunday Morning",
+          "artist": "The Velvet Underground",
+          "album": "The Velvet Underground & Nico 45th Anniversary",
+          "spotify_url": "https://open.spotify.com/track/11607FzqoipskTsXrwEHnJ",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "starLATA",
+          "votes": [
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3gFfmibZP8sNWohbGTu6sI",
+          "title": "Duermete Niño",
+          "artist": "El Payaso Plim Plim",
+          "album": "Las Canciones de Plim Plim Vol. 7",
+          "spotify_url": "https://open.spotify.com/track/3gFfmibZP8sNWohbGTu6sI",
+          "score": 0,
+          "voters_count": 6,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": -1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "42VgiRyg0YjtRVLiPFNxPJ",
+          "title": "Zapatillas",
+          "artist": "El Canto Del Loco",
+          "album": "Zapatillas",
+          "spotify_url": "https://open.spotify.com/track/42VgiRyg0YjtRVLiPFNxPJ",
+          "score": 0,
+          "voters_count": 4,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5FQYc29qrZIg7hsPuAc1ox",
+          "title": "Tarde de domingo rara",
+          "artist": "Amaral",
+          "album": "Gato Negro Dragón Rojo",
+          "spotify_url": "https://open.spotify.com/track/5FQYc29qrZIg7hsPuAc1ox",
+          "score": 0,
+          "voters_count": 0,
+          "submitter": "Lirios Lliris",
+          "votes": []
+        },
+        {
+          "spotify_id": "5qII2n90lVdPDcgXEEVHNy",
+          "title": "Sunday Morning",
+          "artist": "Maroon 5",
+          "album": "Songs About Jane: 10th Anniversary Edition",
+          "spotify_url": "https://open.spotify.com/track/5qII2n90lVdPDcgXEEVHNy",
+          "score": 0,
+          "voters_count": 0,
+          "submitter": "sofiavigara",
+          "votes": []
+        },
+        {
+          "spotify_id": "4Kii4OhkRIezu0KjOiFq0G",
+          "title": "19 Dias y 500 Noches",
+          "artist": "Joaquín Sabina",
+          "album": "19 Dias Y 500 Noches",
+          "spotify_url": "https://open.spotify.com/track/4Kii4OhkRIezu0KjOiFq0G",
+          "score": -1,
+          "voters_count": 3,
+          "submitter": "Andrea Siles",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": -1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1H5tvpoApNDxvxDexoaAUo",
+          "title": "Who Let The Dogs Out",
+          "artist": "Baha Men",
+          "album": "Who Let The Dogs Out",
+          "spotify_url": "https://open.spotify.com/track/1H5tvpoApNDxvxDexoaAUo",
+          "score": -5,
+          "voters_count": 5,
+          "submitter": "Alonso Munoz",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": -1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": -1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "title": "Cuando ves un mensaje de Arturo, Ángel y Victor quejándose de que van perdiendo",
+      "songs": [
+        {
+          "spotify_id": "0KxU9wjCedUxSGdjuFdBDu",
+          "title": "Shut Up",
+          "artist": "Black Eyed Peas",
+          "album": "Elephunk",
+          "spotify_url": "https://open.spotify.com/track/0KxU9wjCedUxSGdjuFdBDu",
+          "score": 6,
+          "voters_count": 8,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "45rQqSqb95p5lkZy13Tl1u",
+          "title": "La llorona",
+          "artist": "Chavela Vargas",
+          "album": "La Llorona",
+          "spotify_url": "https://open.spotify.com/track/45rQqSqb95p5lkZy13Tl1u",
+          "score": 6,
+          "voters_count": 6,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "02LY9cHQcP3g9wtDfykKDs",
+          "title": "Lloraré Las Penas",
+          "artist": "David Bisbal",
+          "album": "Corazón Latino",
+          "spotify_url": "https://open.spotify.com/track/02LY9cHQcP3g9wtDfykKDs",
+          "score": 4,
+          "voters_count": 8,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            },
+            {
+              "voter": "starLATA",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4U0Cx2oGeiUQQCmCByQDxE",
+          "title": "Llorando en la Limo (feat. Alizzz)",
+          "artist": "C. Tangana",
+          "album": "Avida Dollars",
+          "spotify_url": "https://open.spotify.com/track/4U0Cx2oGeiUQQCmCByQDxE",
+          "score": 4,
+          "voters_count": 6,
+          "submitter": "Kike Ceano",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0GVKrtG7QqEYBGOAspofCW",
+          "title": "BLA BLA BLA",
+          "artist": "Måneskin",
+          "album": "RUSH!",
+          "spotify_url": "https://open.spotify.com/track/0GVKrtG7QqEYBGOAspofCW",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4oVO4fGNRRvEn0CRuFO4qv",
+          "title": "La Perla",
+          "artist": "ROSALÍA",
+          "album": "LUX",
+          "spotify_url": "https://open.spotify.com/track/4oVO4fGNRRvEn0CRuFO4qv",
+          "score": 3,
+          "voters_count": 5,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3ydfhgIZIc2j39NLIhpJpq",
+          "title": "Fuck You",
+          "artist": "CeeLo Green",
+          "album": "The Lady Killer (Deluxe)",
+          "spotify_url": "https://open.spotify.com/track/3ydfhgIZIc2j39NLIhpJpq",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6I9VzXrHxO9rA9A5euc8Ak",
+          "title": "Toxic",
+          "artist": "Britney Spears",
+          "album": "In The Zone",
+          "spotify_url": "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
+          "score": 2,
+          "voters_count": 4,
+          "submitter": "Andrea Siles",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "70JuT3NRucLbbJVG1vlDMW",
+          "title": "Ay Que Pesado",
+          "artist": "Mecano",
+          "album": "Entre el Cielo y el Suelo (Bonus Tracks Edition)",
+          "spotify_url": "https://open.spotify.com/track/70JuT3NRucLbbJVG1vlDMW",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "10nyNJ6zNy2YVYLrcwLccB",
+          "title": "No Surprises",
+          "artist": "Radiohead",
+          "album": "OK Computer",
+          "spotify_url": "https://open.spotify.com/track/10nyNJ6zNy2YVYLrcwLccB",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "starLATA",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2BDps5gfm0tJv5RT4BCCug",
+          "title": "Insoportable - Directo en Madrid",
+          "artist": "Dani Martín",
+          "album": "10 Noches en Madrid - 25 p*t*s años (En Directo)",
+          "spotify_url": "https://open.spotify.com/track/2BDps5gfm0tJv5RT4BCCug",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7cmRd1iwDaANckyPHSOv5V",
+          "title": "Autoestima (Feat. Lola Indigo, Alizzz) - Remix",
+          "artist": "Cupido",
+          "album": "Autoestima (Feat. Lola Indigo, Alizzz) [Remix]",
+          "spotify_url": "https://open.spotify.com/track/7cmRd1iwDaANckyPHSOv5V",
+          "score": 1,
+          "voters_count": 5,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "leyla80",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6FstWkgRdHagqJ6qjDbiK0",
+          "title": "Insoportable",
+          "artist": "El Canto Del Loco",
+          "album": "Estados de Animo",
+          "spotify_url": "https://open.spotify.com/track/6FstWkgRdHagqJ6qjDbiK0",
+          "score": 1,
+          "voters_count": 5,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5NTZM8YYeKM2YsGSffVIge",
+          "title": "Loser",
+          "artist": "Beck",
+          "album": "Mellow Gold",
+          "spotify_url": "https://open.spotify.com/track/5NTZM8YYeKM2YsGSffVIge",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "Alonso Munoz",
+          "votes": [
+            {
+              "voter": "leyla80",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "76cy1WJvNGJTj78UqeA5zr",
+          "title": "IDGAF",
+          "artist": "Dua Lipa",
+          "album": "Dua Lipa (Deluxe)",
+          "spotify_url": "https://open.spotify.com/track/76cy1WJvNGJTj78UqeA5zr",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "Blanca",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2lOeZ1UysiCIrmk40XBbWH",
+          "title": "No Me Sirve Más",
+          "artist": "CA7RIEL & Paco Amoroso",
+          "album": "FREE SPIRITS",
+          "spotify_url": "https://open.spotify.com/track/2lOeZ1UysiCIrmk40XBbWH",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "starLATA",
+          "votes": [
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0HeRFbjqrxHGrWKYXroCUx",
+          "title": "Miedo",
+          "artist": "Leiva",
+          "album": "Diciembre",
+          "spotify_url": "https://open.spotify.com/track/0HeRFbjqrxHGrWKYXroCUx",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0jPKUwIK6xiB5xZWXoYGXk",
+          "title": "Ya Supérame",
+          "artist": "Agapornis",
+          "album": "Ya Supérame",
+          "spotify_url": "https://open.spotify.com/track/0jPKUwIK6xiB5xZWXoYGXk",
+          "score": -1,
+          "voters_count": 1,
+          "submitter": "sofiavigara",
+          "votes": [
+            {
+              "voter": "Jorge López Guillén",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "68JGom6rnaOviOQ8Ch4JgW",
+          "title": "Fiesta",
+          "artist": "Raffaella Carrà",
+          "album": "Fiesta",
+          "spotify_url": "https://open.spotify.com/track/68JGom6rnaOviOQ8Ch4JgW",
+          "score": -3,
+          "voters_count": 9,
+          "submitter": "leyla80",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Blanca",
+              "value": -1
+            },
+            {
+              "voter": "Arturito",
+              "value": -1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "title": "Mejor cancion del verano de todos los tiempos",
+      "songs": [
+        {
+          "spotify_id": "4rFCPjKfgbEeNvs1Ku4nbd",
+          "title": "Yo Quiero Bailar",
+          "artist": "Sonia Y Selena",
+          "album": "Yo Quiero Bailar",
+          "spotify_url": "https://open.spotify.com/track/4rFCPjKfgbEeNvs1Ku4nbd",
+          "score": 5,
+          "voters_count": 5,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5Qjx4obghhfhsh6DiUwpNM",
+          "title": "Mayonesa",
+          "artist": "Chocolate",
+          "album": "2000 Grandes Exitos",
+          "spotify_url": "https://open.spotify.com/track/5Qjx4obghhfhsh6DiUwpNM",
+          "score": 4,
+          "voters_count": 6,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2pbLzrByOZPibnYwSXLplI",
+          "title": "Noche de Estrellas",
+          "artist": "José de Rico",
+          "album": "Noche de Estrellas",
+          "spotify_url": "https://open.spotify.com/track/2pbLzrByOZPibnYwSXLplI",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2a1o6ZejUi8U3wzzOtCOYw",
+          "title": "Danza Kuduro",
+          "artist": "Don Omar",
+          "album": "Meet The Orphans",
+          "spotify_url": "https://open.spotify.com/track/2a1o6ZejUi8U3wzzOtCOYw",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Andrea Siles",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "709CndJJB3GTUhQD0LLFse",
+          "title": "Torero",
+          "artist": "Chayanne",
+          "album": "Grandes Exitos",
+          "spotify_url": "https://open.spotify.com/track/709CndJJB3GTUhQD0LLFse",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2tTmW7RDtMQtBk7m2rYeSw",
+          "title": "Quevedo: Bzrp Music Sessions, Vol. 52/66",
+          "artist": "Bizarrap",
+          "album": "Quevedo: Bzrp Music Sessions, Vol. 52/66",
+          "spotify_url": "https://open.spotify.com/track/2tTmW7RDtMQtBk7m2rYeSw",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "macarenaalopezz",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6sHBvzRsuGunQTfCk18KXi",
+          "title": "Bailando por Ahi",
+          "artist": "Juan Magán",
+          "album": "The King Of Dance",
+          "spotify_url": "https://open.spotify.com/track/6sHBvzRsuGunQTfCk18KXi",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5YoITs1m0q8UOQ4AW7N5ga",
+          "title": "Gasolina",
+          "artist": "Daddy Yankee",
+          "album": "Barrio Fino (Bonus Track Version)",
+          "spotify_url": "https://open.spotify.com/track/5YoITs1m0q8UOQ4AW7N5ga",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Coral Gómez",
+          "votes": [
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "61fbKInmWBIJQyUexcogQC",
+          "title": "La Barbacoa",
+          "artist": "Georgie Dann",
+          "album": "Macumba y Otros Tremendos Exitos",
+          "spotify_url": "https://open.spotify.com/track/61fbKInmWBIJQyUexcogQC",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6NG2IIXZfC5Notpz0GIODU",
+          "title": "The Ketchup Song (Aserejé) - Spanish Version",
+          "artist": "Las Ketchup",
+          "album": "Aserejé (The Ketchup Song)",
+          "spotify_url": "https://open.spotify.com/track/6NG2IIXZfC5Notpz0GIODU",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "Kike Ceano",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4Y6cDd4EPHcEbiUKdyvNwM",
+          "title": "Macarena",
+          "artist": "Los Del Rio",
+          "album": "A Mi Me Gusta",
+          "spotify_url": "https://open.spotify.com/track/4Y6cDd4EPHcEbiUKdyvNwM",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1tvdNGCcgAhYaYq7ouIYGJ",
+          "title": "Entre la Playa Ella y Yo",
+          "artist": "Big Yamo",
+          "album": "Big Yamo o Nada",
+          "spotify_url": "https://open.spotify.com/track/1tvdNGCcgAhYaYq7ouIYGJ",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0dgwWXkfcWyB2a2qTgEc0F",
+          "title": "Verano Azul",
+          "artist": "Juan Magán",
+          "album": "Verano Azul",
+          "spotify_url": "https://open.spotify.com/track/0dgwWXkfcWyB2a2qTgEc0F",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6habFhsOp2NvshLv26DqMb",
+          "title": "Despacito",
+          "artist": "Luis Fonsi",
+          "album": "VIDA",
+          "spotify_url": "https://open.spotify.com/track/6habFhsOp2NvshLv26DqMb",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "sofiavigara",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "41Pif07kxWY4V3Nupm8Ugn",
+          "title": "Paquito El Chocolatero",
+          "artist": "King Africa",
+          "album": "Fiesta VIP",
+          "spotify_url": "https://open.spotify.com/track/41Pif07kxWY4V3Nupm8Ugn",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "Angela",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1,
+              "comment": "No son las fiestas del pueblo :("
+            }
+          ]
+        },
+        {
+          "spotify_id": "1y0B0PNEg2CbVKxrla4SiH",
+          "title": "Paquito Chocolatero (Pasodoble)",
+          "artist": "Moros y Cristianos",
+          "album": "Pasodobles y Marchas Moras Vol. 1 (Musica Popular Española)",
+          "spotify_url": "https://open.spotify.com/track/1y0B0PNEg2CbVKxrla4SiH",
+          "score": -1,
+          "voters_count": 3,
+          "submitter": "Alonso Munoz",
+          "votes": [
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0W8nDs4H2cqxxAgszNMYO3",
+          "title": "Waka Waka (Esto es Africa) (feat. Freshlyground)",
+          "artist": "Shakira",
+          "album": "Waka Waka (Esto es Africa) (feat. Freshlyground)",
+          "spotify_url": "https://open.spotify.com/track/0W8nDs4H2cqxxAgszNMYO3",
+          "score": -1,
+          "voters_count": 3,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7k4t7uLgtOxPwTpFmtJNTY",
+          "title": "Tusa",
+          "artist": "KAROL G",
+          "album": "Tusa",
+          "spotify_url": "https://open.spotify.com/track/7k4t7uLgtOxPwTpFmtJNTY",
+          "score": -2,
+          "voters_count": 6,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "macarenaalopezz",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": -1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": -1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "64Xnl4fvHIZvlPz5Fviyz3",
+          "title": "La Canción del Verano",
+          "artist": "La La Love You",
+          "album": "Blockbuster",
+          "spotify_url": "https://open.spotify.com/track/64Xnl4fvHIZvlPz5Fviyz3",
+          "score": -2,
+          "voters_count": 2,
+          "submitter": "Blanca",
+          "votes": [
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "71R6zJsrF3ffc3TBFHfivX",
+          "title": "Bumpy Ride",
+          "artist": "Mohombi",
+          "album": "MoveMeant (International)",
+          "spotify_url": "https://open.spotify.com/track/71R6zJsrF3ffc3TBFHfivX",
+          "score": -3,
+          "voters_count": 5,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Alicia",
+              "value": 1,
+              "comment": "recuerdo desbloqueado"
+            },
+            {
+              "voter": "Arturito",
+              "value": -1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "title": "Canción para limpiar en casa",
+      "songs": [
+        {
+          "spotify_id": "7iAqvWLgZzXvH38lA06QZg",
+          "title": "I Want To Break Free",
+          "artist": "Queen",
+          "album": "Bohemian Rhapsody (The Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/track/7iAqvWLgZzXvH38lA06QZg",
+          "score": 8,
+          "voters_count": 9,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 2
+            },
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "61VeJ59zufLceZXb1SSVKu",
+          "title": "Help, áyudame",
+          "artist": "Tony Ronald",
+          "album": "Help, ayudame",
+          "spotify_url": "https://open.spotify.com/track/61VeJ59zufLceZXb1SSVKu",
+          "score": 3,
+          "voters_count": 5,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4k9EAtZdZrzPlBUsFncXCZ",
+          "title": "Work This Out",
+          "artist": "High School Musical Cast",
+          "album": "High School Musical 2 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/track/4k9EAtZdZrzPlBUsFncXCZ",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "saracantero",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2grjqo0Frpf2okIBiifQKs",
+          "title": "September",
+          "artist": "Earth, Wind & Fire",
+          "album": "The Best Of Earth, Wind & Fire Vol. 1",
+          "spotify_url": "https://open.spotify.com/track/2grjqo0Frpf2okIBiifQKs",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "MAS",
+          "votes": [
+            {
+              "voter": "saracantero",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0GjEhVFGZW8afUYGChu3Rr",
+          "title": "Dancing Queen",
+          "artist": "ABBA",
+          "album": "Arrival",
+          "spotify_url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6M8horg7h52MPTxY0I3dQJ",
+          "title": "La Bilirrubina",
+          "artist": "Juan Luis Guerra 4.40",
+          "album": "Bachata Rosa",
+          "spotify_url": "https://open.spotify.com/track/6M8horg7h52MPTxY0I3dQJ",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "MAS",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "386RUes7n1uM1yfzgeUuwp",
+          "title": "The Lazy Song",
+          "artist": "Bruno Mars",
+          "album": "Doo-Wops & Hooligans",
+          "spotify_url": "https://open.spotify.com/track/386RUes7n1uM1yfzgeUuwp",
+          "score": 1,
+          "voters_count": 5,
+          "submitter": "Alonso Munoz",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "MAS",
+              "value": -1
+            },
+            {
+              "voter": "saracantero",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0wFzeConvV94W8LXLp8jey",
+          "title": "Así Barría Así Así",
+          "artist": "Grupo Infantil Guarderia Pon",
+          "album": "¿Como Están Ustedes? La Música de los Payasos",
+          "spotify_url": "https://open.spotify.com/track/0wFzeConvV94W8LXLp8jey",
+          "score": 1,
+          "voters_count": 5,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            },
+            {
+              "voter": "Coral Gómez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "6htAV9HKCmoDdyyvDNX9DQ",
+          "title": "La lista de la compra (feat. María Jiménez)",
+          "artist": "La Cabra Mecanica",
+          "album": "Vestidos De Domingo",
+          "spotify_url": "https://open.spotify.com/track/6htAV9HKCmoDdyyvDNX9DQ",
+          "score": 1,
+          "voters_count": 5,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Kike Ceano",
+              "value": -1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3VBnhEvPBkH5nUMCtAGpv7",
+          "title": "La Cucaracha",
+          "artist": "El Combo Dominicano",
+          "album": "La Cucaracha",
+          "spotify_url": "https://open.spotify.com/track/3VBnhEvPBkH5nUMCtAGpv7",
+          "score": 1,
+          "voters_count": 6,
+          "submitter": "Jorge López Guillén",
+          "votes": [
+            {
+              "voter": "Lirios Lliris",
+              "value": 2
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": -1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3EvQORwO3na9m9nPKK403y",
+          "title": "Maquillaje",
+          "artist": "Mecano",
+          "album": "Ana, José, Nacho",
+          "spotify_url": "https://open.spotify.com/track/3EvQORwO3na9m9nPKK403y",
+          "score": 1,
+          "voters_count": 3,
+          "submitter": "Andrea Siles",
+          "votes": [
+            {
+              "voter": "Kike Ceano",
+              "value": 1
+            },
+            {
+              "voter": "sofiavigara",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5vNRhkKd0yEAg8suGBpjeY",
+          "title": "APT.",
+          "artist": "ROSÉ",
+          "album": "APT.",
+          "spotify_url": "https://open.spotify.com/track/5vNRhkKd0yEAg8suGBpjeY",
+          "score": 1,
+          "voters_count": 1,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0wQCKR9OFjYu5Kzrk7WivJ",
+          "title": "Corazón partío",
+          "artist": "Alejandro Sanz",
+          "album": "Más",
+          "spotify_url": "https://open.spotify.com/track/0wQCKR9OFjYu5Kzrk7WivJ",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "sofiavigara",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4gFVP1A01QwUsYzev7Atd1",
+          "title": "MIAU",
+          "artist": "CACHÉ",
+          "album": "MIAU",
+          "spotify_url": "https://open.spotify.com/track/4gFVP1A01QwUsYzev7Atd1",
+          "score": 0,
+          "voters_count": 0,
+          "submitter": "Kike Ceano",
+          "votes": []
+        },
+        {
+          "spotify_id": "6IVlHRrjTKep5SS9kbcpTa",
+          "title": "This Is The Last Time",
+          "artist": "Keane",
+          "album": "Hopes And Fears",
+          "spotify_url": "https://open.spotify.com/track/6IVlHRrjTKep5SS9kbcpTa",
+          "score": 0,
+          "voters_count": 0,
+          "submitter": "leyla80",
+          "votes": []
+        },
+        {
+          "spotify_id": "1fp5IuvdAqjEWytc77Rygl",
+          "title": "Nunca Nadie Pudo Volar",
+          "artist": "La Casa Azul",
+          "album": "La Gran Esfera",
+          "spotify_url": "https://open.spotify.com/track/1fp5IuvdAqjEWytc77Rygl",
+          "score": -1,
+          "voters_count": 1,
+          "submitter": "Coral Gómez",
+          "votes": [
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "title": "Canción para mandar una indirecta",
+      "songs": [
+        {
+          "spotify_id": "5PycBIeabfvX3n9ILG7Vrv",
+          "title": "Propuesta Indecente",
+          "artist": "Romeo Santos",
+          "album": "Fórmula, Vol. 2 (Deluxe Edition)",
+          "spotify_url": "https://open.spotify.com/track/5PycBIeabfvX3n9ILG7Vrv",
+          "score": 4,
+          "voters_count": 8,
+          "submitter": "eva.s1100",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": -1
+            },
+            {
+              "voter": "vscampo85",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "0UQitarNPDgB7ObJCj47kn",
+          "title": "Quedate a dormir",
+          "artist": "M-Clan",
+          "album": "Usar Y Tirar",
+          "spotify_url": "https://open.spotify.com/track/0UQitarNPDgB7ObJCj47kn",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "Lirios Lliris",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7aE5ZtnxxRKDf9y8MH2rBm",
+          "title": "Hazme Caso",
+          "artist": "Jarana",
+          "album": "Musicanet 2001 \"I Certamen Musical del Ayuntamiento de Villena\"",
+          "spotify_url": "https://open.spotify.com/track/7aE5ZtnxxRKDf9y8MH2rBm",
+          "score": 4,
+          "voters_count": 4,
+          "submitter": "vscampo85",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4nrPB8O7Y7wsOCJdgXkthe",
+          "title": "Shakira: Bzrp Music Sessions, Vol. 53/66",
+          "artist": "Bizarrap",
+          "album": "Shakira: Bzrp Music Sessions, Vol. 53/66",
+          "spotify_url": "https://open.spotify.com/track/4nrPB8O7Y7wsOCJdgXkthe",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "DJ Real Victor Sanchez",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "5jt25aFjW2kNoBqaEVaz5W",
+          "title": "LA INOCENTE",
+          "artist": "Mora",
+          "album": "MICRODOSIS",
+          "spotify_url": "https://open.spotify.com/track/5jt25aFjW2kNoBqaEVaz5W",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Andrea Siles",
+          "votes": [
+            {
+              "voter": "AngelVicar",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "4GKjSwmowWO082NGn11wNj",
+          "title": "Ester Expósito",
+          "artist": "Dani Martín",
+          "album": "Ester Expósito",
+          "spotify_url": "https://open.spotify.com/track/4GKjSwmowWO082NGn11wNj",
+          "score": 3,
+          "voters_count": 3,
+          "submitter": "Sara",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 3
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "Andrea Siles",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "09QG9D1BI4TRvGq64NghRg",
+          "title": "Todo",
+          "artist": "Pereza",
+          "album": "Animales",
+          "spotify_url": "https://open.spotify.com/track/09QG9D1BI4TRvGq64NghRg",
+          "score": 2,
+          "voters_count": 4,
+          "submitter": "Alicia",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "vscampo85",
+              "value": 1
+            },
+            {
+              "voter": "leyla80",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2rurDawMfoKP4uHyb2kJBt",
+          "title": "Te Felicito",
+          "artist": "Shakira",
+          "album": "Te Felicito",
+          "spotify_url": "https://open.spotify.com/track/2rurDawMfoKP4uHyb2kJBt",
+          "score": 2,
+          "voters_count": 2,
+          "submitter": "AngelVicar",
+          "votes": [
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "spotify_id": "7MDfNYdpdohHjmFsYK44KU",
+          "title": "COMO UN G",
+          "artist": "ROSALÍA",
+          "album": "MOTOMAMI",
+          "spotify_url": "https://open.spotify.com/track/7MDfNYdpdohHjmFsYK44KU",
+          "score": 0,
+          "voters_count": 4,
+          "submitter": "Mariacm",
+          "votes": [
+            {
+              "voter": "Andrea Siles",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Arturito",
+              "value": -1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "1upjD98mQNCykbNch2ZI81",
+          "title": "Esa sonrisa",
+          "artist": "Brock Ansiolitiko",
+          "album": "Incendio",
+          "spotify_url": "https://open.spotify.com/track/1upjD98mQNCykbNch2ZI81",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "Arturito",
+          "votes": [
+            {
+              "voter": "leyla80",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "3YRCqOhFifThpSRFJ1VWFM",
+          "title": "November Rain",
+          "artist": "Guns N' Roses",
+          "album": "Use Your Illusion I",
+          "spotify_url": "https://open.spotify.com/track/3YRCqOhFifThpSRFJ1VWFM",
+          "score": 0,
+          "voters_count": 2,
+          "submitter": "leyla80",
+          "votes": [
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Alicia",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "spotify_id": "2okIVxq5V9JDpATsGA3t36",
+          "title": "Rata De Dos Patas",
+          "artist": "Paquita La Del Barrio",
+          "album": "Taco Placero",
+          "spotify_url": "https://open.spotify.com/track/2okIVxq5V9JDpATsGA3t36",
+          "score": -1,
+          "voters_count": 6,
+          "submitter": "Alonso Munoz",
+          "votes": [
+            {
+              "voter": "Lirios Lliris",
+              "value": 2
+            },
+            {
+              "voter": "Alicia",
+              "value": 1
+            },
+            {
+              "voter": "AngelVicar",
+              "value": -1
+            },
+            {
+              "voter": "Mariacm",
+              "value": -1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": -1
+            },
+            {
+              "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
