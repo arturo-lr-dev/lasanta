@@ -5,13 +5,13 @@
     "visibility": "UNLISTED",
     "mode": "ACCELERATED",
     "downvotes": "ON",
-    "rounds": 12,
+    "rounds": 13,
     "songs_per_round": 1,
     "players": "24 / 100"
   },
   "standings": [
     {
-      "player": "Sara",
+      "player": "Mariacm",
       "score": 39
     },
     {
@@ -19,8 +19,8 @@
       "score": 37
     },
     {
-      "player": "Mariacm",
-      "score": 36
+      "player": "Sara",
+      "score": 37
     },
     {
       "player": "vscampo85",
@@ -39,24 +39,24 @@
       "score": 25
     },
     {
-      "player": "DJ Real Victor Sanchez",
-      "score": 23
+      "player": "eva.s1100",
+      "score": 24
     },
     {
-      "player": "eva.s1100",
-      "score": 20
+      "player": "DJ Real Victor Sanchez",
+      "score": 22
     },
     {
       "player": "Lirios Lliris",
       "score": 18
     },
     {
-      "player": "Andrea Siles",
-      "score": 14
+      "player": "AngelVicar",
+      "score": 16
     },
     {
-      "player": "AngelVicar",
-      "score": 13
+      "player": "Andrea Siles",
+      "score": 14
     },
     {
       "player": "Angela",
@@ -67,8 +67,12 @@
       "score": 10
     },
     {
-      "player": "Arturito",
+      "player": "Coral Gómez",
       "score": 9
+    },
+    {
+      "player": "Arturito",
+      "score": 8
     },
     {
       "player": "Kike Ceano",
@@ -76,10 +80,6 @@
     },
     {
       "player": "sofiavigara",
-      "score": 5
-    },
-    {
-      "player": "Coral Gómez",
       "score": 5
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "player": "Alonso Munoz",
-      "score": -7
+      "score": -5
     },
     {
       "player": "leyla80",
@@ -5215,6 +5215,226 @@
             },
             {
               "voter": "DJ Real Victor Sanchez",
+              "value": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "title": "Canción para el/la ganador/a de la Liga de la Música",
+      "songs": [
+        {
+          "title": "Campeones Oeoeoe",
+          "artist": "Banda Española Fiesta",
+          "album": "Campeones, Campeones !! Música para la Fiesta de la Afición. Himnos y Canticos",
+          "score": 4,
+          "voters_count": 4,
+          "position": "1st",
+          "submitter": "Coral Gómez",
+          "spotify_id": "1JhhFm9AIoR8tZcm126qiV",
+          "spotify_url": "https://open.spotify.com/track/1JhhFm9AIoR8tZcm126qiV",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "title": "The Winner Takes It All",
+          "artist": "ABBA",
+          "album": "Super Trouper",
+          "score": 4,
+          "voters_count": 4,
+          "position": "1st",
+          "submitter": "eva.s1100",
+          "spotify_id": "3oEkrIfXfSh9zGnE7eBzSV",
+          "spotify_url": "https://open.spotify.com/track/3oEkrIfXfSh9zGnE7eBzSV",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "title": "We Are The Champions - Remastered 2011",
+          "artist": "Queen",
+          "album": "News Of The World (2011 Remaster)",
+          "score": 3,
+          "voters_count": 5,
+          "position": "3rd",
+          "submitter": "Mariacm",
+          "spotify_id": "1lCRw5FEZ1gPDNPzy1K4zW",
+          "spotify_url": "https://open.spotify.com/track/1lCRw5FEZ1gPDNPzy1K4zW",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            },
+            {
+              "voter": "Alonso Munoz",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "title": "Waka Waka (Esto es Africa) (feat. Freshlyground)",
+          "artist": "Shakira",
+          "album": "Waka Waka (Esto es Africa) (feat. Freshlyground)",
+          "score": 3,
+          "voters_count": 3,
+          "position": "4th",
+          "submitter": "AngelVicar",
+          "spotify_id": "0W8nDs4H2cqxxAgszNMYO3",
+          "spotify_url": "https://open.spotify.com/track/0W8nDs4H2cqxxAgszNMYO3",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": 1
+            },
+            {
+              "voter": "Mariacm",
+              "value": 1
+            },
+            {
+              "voter": "eva.s1100",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "title": "El Rey",
+          "artist": "Vicente Fernández",
+          "album": "Historia De Un Idolo Vol.II",
+          "score": 2,
+          "voters_count": 2,
+          "position": "5th",
+          "submitter": "Alonso Munoz",
+          "spotify_id": "32r25QdtfHgAxjohp2EoPH",
+          "spotify_url": "https://open.spotify.com/track/32r25QdtfHgAxjohp2EoPH",
+          "votes": [
+            {
+              "voter": "Sara",
+              "value": 1
+            },
+            {
+              "voter": "Lirios Lliris",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "title": "De los malos",
+          "artist": "Elbicho",
+          "album": "El Bicho",
+          "score": 0,
+          "voters_count": 2,
+          "position": "6th",
+          "submitter": "Lirios Lliris",
+          "spotify_id": "4qeoUPvx2TC0xb7sxoEekP",
+          "spotify_url": "https://open.spotify.com/track/4qeoUPvx2TC0xb7sxoEekP",
+          "votes": [
+            {
+              "voter": "Alonso Munoz",
+              "value": 1
+            },
+            {
+              "voter": "Sara",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "title": "Princesas",
+          "artist": "Pereza",
+          "album": "Animales",
+          "score": -1,
+          "voters_count": 1,
+          "position": "7th",
+          "submitter": "Arturito",
+          "spotify_id": "3hlWUNjAlbZ6nOjAbrivBv",
+          "spotify_url": "https://open.spotify.com/track/3hlWUNjAlbZ6nOjAbrivBv",
+          "votes": [
+            {
+              "voter": "Mariacm",
+              "value": -1
+            }
+          ]
+        },
+        {
+          "title": "So payaso",
+          "artist": "Extremoduro",
+          "album": "Agila",
+          "score": -1,
+          "voters_count": 1,
+          "position": "7th",
+          "submitter": "DJ Real Victor Sanchez",
+          "spotify_id": "5HSpMRUC4m3L3q48to2Kmu",
+          "spotify_url": "https://open.spotify.com/track/5HSpMRUC4m3L3q48to2Kmu",
+          "votes": [
+            {
+              "voter": "Arturito",
+              "value": -1,
+              "comment": "cheater"
+            }
+          ]
+        },
+        {
+          "title": "SUPERESTRELLA",
+          "artist": "Aitana",
+          "album": "CUARTO AZUL",
+          "score": -2,
+          "voters_count": 2,
+          "position": "9th",
+          "submitter": "Sara",
+          "spotify_id": "6hpuesKPNa3WhV48O7Fa47",
+          "spotify_url": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47",
+          "votes": [
+            {
+              "voter": "Lirios Lliris",
+              "value": -1
+            },
+            {
+              "voter": "eva.s1100",
               "value": -1
             }
           ]

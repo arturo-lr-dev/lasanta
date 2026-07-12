@@ -9,7 +9,7 @@
 | Visibilidad | UNLISTED |
 | Modo | ACCELERATED |
 | Downvotes | ON |
-| Rondas | 12 |
+| Rondas | 13 |
 | Canciones por ronda | 1 |
 | Jugadores | 24 / 100 |
 
@@ -17,29 +17,29 @@
 
 | Pos | Jugador | Puntos |
 |-----|---------|--------|
-| 1 | Sara | 39 |
+| 1 | Mariacm | 39 |
 | 2 | Alicia | 37 |
-| 3 | Mariacm | 36 |
+| 3 | Sara | 37 |
 | 4 | vscampo85 | 34 |
 | 5 | Jorge López Guillén | 32 |
 | 6 | MAS | 30 |
 | 7 | saracantero | 25 |
-| 8 | DJ Real Victor Sanchez | 23 |
-| 9 | eva.s1100 | 20 |
+| 8 | eva.s1100 | 24 |
+| 9 | DJ Real Victor Sanchez | 22 |
 | 10 | Lirios Lliris | 18 |
-| 11 | Andrea Siles | 14 |
-| 12 | AngelVicar | 13 |
+| 11 | AngelVicar | 16 |
+| 12 | Andrea Siles | 14 |
 | 13 | Angela | 12 |
 | 14 | macarenaalopezz | 10 |
-| 15 | Arturito | 9 |
-| 16 | Kike Ceano | 6 |
-| 17 | sofiavigara | 5 |
-| 18 | Coral Gómez | 5 |
+| 15 | Coral Gómez | 9 |
+| 16 | Arturito | 8 |
+| 17 | Kike Ceano | 6 |
+| 18 | sofiavigara | 5 |
 | 19 | Carla Lala | 4 |
 | 20 | Blanca | 2 |
 | 21 | Manuel Martinez | 0 |
 | 22 | starLATA | -3 |
-| 23 | Alonso Munoz | -7 |
+| 23 | Alonso Munoz | -5 |
 | 24 | leyla80 | -8 |
 
 ---
@@ -492,3 +492,28 @@
 | | | | | | | Alonso Munoz: 1, Alicia: -1 |
 | 12 | Rata De Dos Patas | Paquita La Del Barrio | Taco Placero | Alonso Munoz | -1 | 6 voters |
 | | | | | | | Lirios Lliris: 2, Alicia: 1, AngelVicar: -1, Mariacm: -1, eva.s1100: -1, DJ Real Victor Sanchez: -1 |
+
+---
+
+## ROUND 13: Canción para el/la ganador/a de la Liga de la Música
+
+| Pos | Canción | Artista | Álbum | Jugador | Pts | Votos |
+|-----|---------|---------|-------|---------|-----|-------|
+| 1 | Campeones Oeoeoe | Banda Española Fiesta | Campeones, Campeones !! Música para la Fiesta de la Afición. Himnos y Canticos | Coral Gómez | 4 | 4 voters |
+| | | | | | | Mariacm: 1, Alonso Munoz: 1, Lirios Lliris: 1, eva.s1100: 1 |
+| 1 | The Winner Takes It All | ABBA | Super Trouper | eva.s1100 | 4 | 4 voters |
+| | | | | | | Arturito: 1, Sara: 1, Mariacm: 1, Alonso Munoz: 1 |
+| 3 | We Are The Champions - Remastered 2011 | Queen | News Of The World (2011 Remaster) | Mariacm | 3 | 5 voters |
+| | | | | | | Arturito: 1, Sara: 1, Lirios Lliris: 1, eva.s1100: 1, Alonso Munoz: -1 |
+| 4 | Waka Waka (Esto es Africa) (feat. Freshlyground) | Shakira | Waka Waka (Esto es Africa) (feat. Freshlyground) | AngelVicar | 3 | 3 voters |
+| | | | | | | Arturito: 1, Mariacm: 1, eva.s1100: 1 |
+| 5 | El Rey | Vicente Fernández | Historia De Un Idolo Vol.II | Alonso Munoz | 2 | 2 voters |
+| | | | | | | Sara: 1, Lirios Lliris: 1 |
+| 6 | De los malos | Elbicho | El Bicho | Lirios Lliris | 0 | 2 voters |
+| | | | | | | Alonso Munoz: 1, Sara: -1 |
+| 7 | Princesas | Pereza | Animales | Arturito | -1 | 1 voters |
+| | | | | | | Mariacm: -1 |
+| 7 | So payaso | Extremoduro | Agila | DJ Real Victor Sanchez | -1 | 1 voters |
+| | | | | | | Arturito: -1 («cheater») |
+| 9 | SUPERESTRELLA | Aitana | CUARTO AZUL | Sara | -2 | 2 voters |
+| | | | | | | Lirios Lliris: -1, eva.s1100: -1 |
